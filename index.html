@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yogeshwaran MJ | Portfolio</title>
+    
+    <!-- Tools: Tailwind for design, AOS for animation -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <style>
+        .glass { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(15px); border: 1px solid rgba(255,255,255,0.2); }
+        .gradient-bg { background: linear-gradient(135deg, #0f172a 0%, #1e40af 100%); }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans overflow-x-hidden">
+
+    <!-- HERO SECTION -->
+    <section class="gradient-bg h-screen flex flex-col justify-center items-center text-center px-6">
+        <h1 class="text-6xl md:text-8xl font-black mb-4 tracking-tighter" data-aos="zoom-out">
+            Yogeshwaran M J
+        </h1>
+        <p id="typing-text" class="text-xl md:text-3xl text-blue-300 font-light h-8"></p>
+        
+        <div class="mt-12 space-x-4" data-aos="fade-up" data-aos-delay="1000">
+            <a href="#contact" class="bg-blue-600 hover:bg-blue-500 px-8 py-3 rounded-full font-bold transition-all shadow-lg">Hire Me</a>
+            <a href="#internships" class="border border-white/30 hover:bg-white/10 px-8 py-3 rounded-full font-bold transition-all">View Work</a>
+        </div>
+    </section>
+
+    <!-- EDUCATION & SKILLS -->
+    <section class="max-w-6xl mx-auto py-20 px-6 grid md:grid-cols-2 gap-10">
+        <div class="glass p-10 rounded-3xl" data-aos="fade-right">
+            <h2 class="text-3xl font-bold mb-6 text-blue-400">🎓 Education</h2>
+            <div class="border-l-4 border-blue-500 pl-6">
+                <h3 class="text-2xl font-bold">BCA Data Science</h3>
+                <p class="text-lg text-slate-300">SRM Institute of Science and Technology (Ramapuram)</p>
+                <p class="text-sm text-blue-400 mt-2 font-mono">Specializing in Data Analytics & Machine Learning</p>
+            </div>
+        </div>
+
+        <div class="glass p-10 rounded-3xl" data-aos="fade-left">
+            <h2 class="text-3xl font-bold mb-6 text-blue-400">🛠 Skills</h2>
+            <div class="flex flex-wrap gap-3">
+                <span class="bg-blue-900/50 px-4 py-2 rounded-lg border border-blue-500/30 text-sm">Data Analysis</span>
+                <span class="bg-blue-900/50 px-4 py-2 rounded-lg border border-blue-500/30 text-sm">Cyber Security</span>
+                <span class="bg-blue-900/50 px-4 py-2 rounded-lg border border-blue-500/30 text-sm">Python</span>
+                <span class="bg-blue-900/50 px-4 py-2 rounded-lg border border-blue-500/30 text-sm">SQL</span>
+                <span class="bg-blue-900/50 px-4 py-2 rounded-lg border border-blue-500/30 text-sm">Power BI</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERNSHIPS SECTION -->
+    <section id="internships" class="max-w-6xl mx-auto py-20 px-6">
+        <h2 class="text-4xl font-bold mb-12 text-center" data-aos="fade-up">🚀 Practical Experience</h2>
+        
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- Internship 1 -->
+            <div class="glass p-8 rounded-2xl hover:scale-105 transition-transform cursor-pointer" data-aos="flip-left">
+                <div class="text-blue-500 text-xs font-bold uppercase tracking-widest mb-2">Cyber Security</div>
+                <h3 class="text-2xl font-bold mb-4">Cyberentityz</h3>
+                <p class="text-slate-400">Completed intensive training in **Cyber Security Basics**, focusing on threat detection and digital safety.</p>
+            </div>
+
+            <!-- Internship 2 -->
+            <div class="glass p-8 rounded-2xl hover:scale-105 transition-transform cursor-pointer" data-aos="flip-right">
+                <div class="text-green-500 text-xs font-bold uppercase tracking-widest mb-2">Data Analytics</div>
+                <h3 class="text-2xl font-bold mb-4">Plant Green Inertia</h3>
+                <p class="text-slate-400">Worked as a **Data Analyst Intern**, transforming raw data into actionable business insights.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="max-w-4xl mx-auto py-20 px-6 text-center">
+        <div class="glass p-12 rounded-3xl shadow-2xl" data-aos="zoom-in">
+            <h2 class="text-4xl font-bold mb-8">Let's Talk Data</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <a href="mailto:babuyogi482@gmail.com" class="hover:text-blue-400 transition">Email</a>
+                <a href="https://www.linkedin.com/in/yogeshwaran-m-j-6b3758374" target="_blank" class="hover:text-blue-400 transition">LinkedIn</a>
+                <a href="https://github.com/yogeshwork06" target="_blank" class="hover:text-blue-400 transition">GitHub</a>
+                <a href="tel:+91XXXXXXXXXX" class="hover:text-blue-400 transition">Mobile</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- JAVASCRIPT BRAIN -->
+    <script>
+        // Initialize Animations
+        AOS.init({ duration: 1000, once: false });
+
+        // Typing Effect
+        const text = "BCA Data Science | Aspiring Data Scientist";
+        let i = 0;
+        function typing() {
+            if (i < text.length) {
+                document.getElementById("typing-text").innerHTML += text.charAt(i);
+                i++;
+                setTimeout(typing, 100);
+            }
+        }
+        window.onload = typing;
+    </script>
+
+</body>
+</html>
